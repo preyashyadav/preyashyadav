@@ -118,7 +118,6 @@ Open to      SWE · Backend · Full-Stack · Applied AI · Forward Deployed Engi
 
 <!--START_SECTION:activity-->
 - **Issue · open · [anthropics/claude-code](https://github.com/anthropics/claude-code/issues/78988)** — Reported a reproducible macOS configuration-path bug with detailed impact analysis.
-- **Pull request · merged · [Pasternack-Lab/RiverBuilder](https://github.com/Pasternack-Lab/RiverBuilder/pull/7)** — Shipped RiverBuilder v1.3 cross-section features and bug fixes.
 <!--END_SECTION:activity-->
 
 <sub>Selected automatically from my recent pull requests and issue reports in public open-source repositories. Routine commits are intentionally omitted.</sub>
